@@ -7,7 +7,7 @@ Syntax to propose the Project Idea ->
 - Description of project
 - Target Audience
 
- ===========================================================================================================================================================
+ =================================================================================
 
  Sample Proposal of Project idea 
  - Akshay Kurve (akshaykurve)
